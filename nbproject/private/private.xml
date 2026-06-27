@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/index.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/adminlogin.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/dashboard.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/viewpatient.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/addpatient.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/addpatientprocess.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/editPatient.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/updatepatients.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/deletepatients.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/patientRegister.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/patientRegisterProcess.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/bookAppointment.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/bookAppointmentProcess.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/viewAppointments.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/logout.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/addDoctor.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/addDoctorProcess.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/viewDoctors.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/deleteDoctor.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/reports.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/update.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/updateProcess.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/downloadReport.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/printPatient.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/success.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/doctorSuccess.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/appointmentSuccess.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/statusSuccess.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/adminAppointments.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/editDoctor.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/updateDoctor.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/doctorTiming.jsp</file>
+            <file>file:/D:/OneDrive/Documents/NetBeansProjects/WebApplication9/web/appointmentReceipt.jsp</file>
+        </group>
+    </open-files>
+</project-private>
